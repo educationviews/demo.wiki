@@ -1,8 +1,8 @@
 #include<stdio.h>
-// #include<stdlib.h>
+#include<stdlib.h>
 int main()
 {
-	int cost , profit,selling;
+	int cost, profit,selling;
 	printf("Enter the selling price of article=");
 	scanf("%d",&selling);
 	printf("Enter the profit on article=");
